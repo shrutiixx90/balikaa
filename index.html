@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BALIKAA — Made to Stand Out</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <!-- Remix Icons for social + UI icons -->
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ============================================================
+       NAVBAR
+  ============================================================ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+
+      <!-- Logo -->
+      <a href="#home" class="nav-logo">BALIKAA</a>
+
+      <!-- Desktop links -->
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#shop" class="nav-link">Shop</a></li>
+        <li><a href="#oversized" class="nav-link">Oversized</a></li>
+        <li><a href="#cropfits" class="nav-link">Crop Fits</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <!-- Nav actions -->
+      <div class="nav-actions">
+        <!-- Cart icon + counter -->
+        <button class="cart-btn" id="cartBtn" aria-label="Cart">
+          <i class="ri-shopping-bag-line"></i>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+        <!-- Hamburger -->
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+
+    </div>
+
+    <!-- Mobile menu overlay -->
+    <div class="mobile-menu" id="mobileMenu">
+      <ul>
+        <li><a href="#home" class="mob-link">Home</a></li>
+        <li><a href="#shop" class="mob-link">Shop</a></li>
+        <li><a href="#oversized" class="mob-link">Oversized</a></li>
+        <li><a href="#cropfits" class="mob-link">Crop Fits</a></li>
+        <li><a href="#about" class="mob-link">About</a></li>
+        <li><a href="#contact" class="mob-link">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ============================================================
+       HERO SECTION
+  ============================================================ -->
+  <section class="hero" id="home">
+    <!-- 
+      REPLACE IMAGE: Change the URL below to your own hero image.
+      Recommended size: 1920x1080px, portrait-forward fashion editorial.
+    -->
+    <div class="hero-bg">
+      <img
+        src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=1600&q=80"
+        alt="Balikaa Hero"
+        class="hero-img"
+      />
+      <div class="hero-overlay"></div>
+    </div>
+
+    <div class="hero-content">
+      <p class="hero-tag reveal">New Collection 2025</p>
+      <h1 class="hero-heading reveal">
+        made to<br /><em>stand out.</em>
+      </h1>
+      <p class="hero-sub reveal">
+        Feminine streetwear for girls who own every room they walk into.
+      </p>
+      <a href="#shop" class="btn btn-light reveal">Shop Now <i class="ri-arrow-right-line"></i></a>
+    </div>
+
+    <!-- Scroll hint -->
+    <div class="scroll-hint">
+      <span>scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       MARQUEE STRIP
+  ============================================================ -->
+  <div class="marquee-strip">
+    <div class="marquee-track">
+      <span>Oversized Tees</span><span>✦</span>
+      <span>Crop Fits</span><span>✦</span>
+      <span>Feminine Streetwear</span><span>✦</span>
+      <span>New Arrivals 2025</span><span>✦</span>
+      <span>Made to Stand Out</span><span>✦</span>
+      <span>Oversized Tees</span><span>✦</span>
+      <span>Crop Fits</span><span>✦</span>
+      <span>Feminine Streetwear</span><span>✦</span>
+      <span>New Arrivals 2025</span><span>✦</span>
+      <span>Made to Stand Out</span><span>✦</span>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       FEATURED COLLECTION — OVERSIZED T-SHIRTS
+  ============================================================ -->
+  <section class="collection" id="shop">
+    <div class="container">
+
+      <div class="section-header reveal">
+        <p class="section-tag">Featured</p>
+        <h2 class="section-title">The Collection</h2>
+        <p class="section-sub">Every piece made for girls who set the trend, never follow it.</p>
+      </div>
+
+      <!-- Category tabs -->
+      <div class="category-tabs reveal">
+        <button class="tab-btn active" data-filter="all">All</button>
+        <button class="tab-btn" data-filter="oversized">Oversized</button>
+        <button class="tab-btn" data-filter="crop">Crop Fits</button>
+      </div>
+
+      <!-- Product grid -->
+      <div class="product-grid" id="productGrid">
+
+        <!-- OVERSIZED T-SHIRTS -->
+        <!-- REPLACE IMAGE: product-1 — oversized tee, 600x750px recommended -->
+        <div class="product-card reveal" data-category="oversized">
+          <div class="product-img-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1576566588028-4147f3842f27?w=600&q=80"
+              alt="Balikaa Oversized Tee — Cloud White"
+              class="product-img"
+            />
+            <div class="product-badge">Bestseller</div>
+            <div class="product-actions">
+              <button class="quick-add" data-name="Cloud White Oversized Tee" data-price="1299">Add to Cart</button>
+            </div>
+          </div>
+          <div class="product-info">
+            <span class="product-cat">Oversized</span>
+            <h3 class="product-name">Cloud White Oversized Tee</h3>
+            <p class="product-price">₹1,299</p>
+          </div>
+        </div>
+
+        <!-- REPLACE IMAGE: product-2 — oversized tee dark, 600x750px -->
+        <div class="product-card reveal" data-category="oversized">
+          <div class="product-img-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w=600&q=80"
+              alt="Balikaa Oversized Tee — Noir Black"
+              class="product-img"
+            />
+            <div class="product-badge new-badge">New</div>
+            <div class="product-actions">
+              <button class="quick-add" data-name="Noir Black Oversized Tee" data-price="1399">Add to Cart</button>
+            </div>
+          </div>
+          <div class="product-info">
+            <span class="product-cat">Oversized</span>
+            <h3 class="product-name">Noir Black Oversized Tee</h3>
+            <p class="product-price">₹1,399</p>
+          </div>
+        </div>
+
+        <!-- REPLACE IMAGE: product-3 — crop tee, 600x750px -->
+        <div class="product-card reveal" data-category="crop">
+          <div class="product-img-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1562157873-818bc0726f68?w=600&q=80"
+              alt="Balikaa Crop Fit — Blush Pink"
+              class="product-img"
+            />
+            <div class="product-badge">Fan Fave</div>
+            <div class="product-actions">
+              <button class="quick-add" data-name="Blush Pink Crop Fit Tee" data-price="999">Add to Cart</button>
+            </div>
+          </div>
+          <div class="product-info">
+            <span class="product-cat">Crop Fit</span>
+            <h3 class="product-name">Blush Pink Crop Fit Tee</h3>
+            <p class="product-price">₹999</p>
+          </div>
+        </div>
+
+        <!-- REPLACE IMAGE: product-4 — crop tee beige, 600x750px -->
+        <div class="product-card reveal" data-category="crop">
+          <div class="product-img-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1618932260643-eee4a2f652a6?w=600&q=80"
+              alt="Balikaa Crop Fit — Sand Beige"
+              class="product-img"
+            />
+            <div class="product-badge new-badge">New</div>
+            <div class="product-actions">
+              <button class="quick-add" data-name="Sand Beige Crop Fit Tee" data-price="1099">Add to Cart</button>
+            </div>
+          </div>
+          <div class="product-info">
+            <span class="product-cat">Crop Fit</span>
+            <h3 class="product-name">Sand Beige Crop Fit Tee</h3>
+            <p class="product-price">₹1,099</p>
+          </div>
+        </div>
+
+        <!-- REPLACE IMAGE: product-5 — oversized streetwear, 600x750px -->
+        <div class="product-card reveal" data-category="oversized" id="oversized">
+          <div class="product-img-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1609234656388-0ff363383899?w=600&q=80"
+              alt="Balikaa Oversized Tee — Smoke Grey"
+              class="product-img"
+            />
+            <div class="product-actions">
+              <button class="quick-add" data-name="Smoke Grey Oversized Tee" data-price="1299">Add to Cart</button>
+            </div>
+          </div>
+          <div class="product-info">
+            <span class="product-cat">Oversized</span>
+            <h3 class="product-name">Smoke Grey Oversized Tee</h3>
+            <p class="product-price">₹1,299</p>
+          </div>
+        </div>
+
+        <!-- REPLACE IMAGE: product-6 — crop streetwear, 600x750px -->
+        <div class="product-card reveal" data-category="crop" id="cropfits">
+          <div class="product-img-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1495105787522-5334e3ffa0ef?w=600&q=80"
+              alt="Balikaa Crop Fit — Classic White"
+              class="product-img"
+            />
+            <div class="product-actions">
+              <button class="quick-add" data-name="Classic White Crop Fit Tee" data-price="949">Add to Cart</button>
+            </div>
+          </div>
+          <div class="product-info">
+            <span class="product-cat">Crop Fit</span>
+            <h3 class="product-name">Classic White Crop Fit Tee</h3>
+            <p class="product-price">₹949</p>
+          </div>
+        </div>
+
+      </div><!-- /product-grid -->
+    </div>
+  </section>
+
+  <!-- ============================================================
+       NEW ARRIVALS
+  ============================================================ -->
+  <section class="new-arrivals" id="arrivals">
+    <div class="container">
+      <div class="arrivals-grid">
+
+        <!-- Left — big editorial image -->
+        <div class="arrivals-left reveal">
+          <!-- REPLACE IMAGE: new arrivals editorial, portrait, 800x1000px -->
+          <img
+            src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=800&q=80"
+            alt="New Arrivals Editorial"
+            class="arrivals-big-img"
+          />
+          <div class="arrivals-img-label">New In</div>
+        </div>
+
+        <!-- Right — text + small cards -->
+        <div class="arrivals-right">
+          <div class="section-header left-align reveal">
+            <p class="section-tag">Drop 01 — 2025</p>
+            <h2 class="section-title">New Arrivals</h2>
+            <p class="section-sub">
+              Fresh drops hitting your wardrobe. Minimal cuts, maximum attitude.
+              Every piece is limited — don't sleep on it.
+            </p>
+          </div>
+
+          <div class="arrivals-small-grid">
+            <!-- REPLACE IMAGE: arrival small 1, 400x500px -->
+            <div class="arrival-card reveal">
+              <img
+                src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?w=400&q=80"
+                alt="Arrival — Cream Oversized"
+              />
+              <div class="arrival-card-info">
+                <span>Cream Oversized Drop</span>
+                <strong>₹1,349</strong>
+              </div>
+            </div>
+            <!-- REPLACE IMAGE: arrival small 2, 400x500px -->
+            <div class="arrival-card reveal">
+              <img
+                src="https://images.unsplash.com/photo-1554568218-0f1715e72254?w=400&q=80"
+                alt="Arrival — Rose Crop Fit"
+              />
+              <div class="arrival-card-info">
+                <span>Rose Crop Fit Drop</span>
+                <strong>₹1,099</strong>
+              </div>
+            </div>
+          </div>
+
+          <a href="#shop" class="btn btn-dark reveal">View All Drops <i class="ri-arrow-right-line"></i></a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       BRAND STORY / ABOUT
+  ============================================================ -->
+  <section class="about" id="about">
+    <div class="about-bg">
+      <!-- REPLACE IMAGE: about background, wide landscape, 1600x900px -->
+      <img
+        src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=1600&q=80"
+        alt="Balikaa Brand Story"
+        class="about-bg-img"
+      />
+      <div class="about-overlay"></div>
+    </div>
+    <div class="container">
+      <div class="about-content reveal">
+        <p class="section-tag light">Our Story</p>
+        <h2 class="section-title light">We are <em>Balikaa.</em></h2>
+        <p class="about-text">
+          Balikaa was born from a simple truth: girls who own their energy deserve clothes that match it.
+          We design feminine streetwear that lives between effortless and powerful — 
+          oversized tees that drape like confidence, crop fits that hug like armour.
+        </p>
+        <p class="about-text">
+          No rules. No filters. Just you, showing up exactly as you are.
+          Balikaa is for every girl who walks into a room and makes it hers.
+        </p>
+        <a href="#shop" class="btn btn-light reveal">Shop the Story <i class="ri-arrow-right-line"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       INSTAGRAM GALLERY
+  ============================================================ -->
+  <section class="instagram" id="instagram">
+    <div class="container">
+      <div class="section-header reveal">
+        <p class="section-tag">Stay Connected</p>
+        <h2 class="section-title">@balikaaofficial</h2>
+        <p class="section-sub">Tag us to be featured on our feed.</p>
+      </div>
+
+      <div class="insta-grid reveal">
+        <!-- REPLACE IMAGES: Instagram feed images, square 600x600px -->
+        <div class="insta-item">
+          <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?w=600&q=80" alt="Balikaa Instagram 1" />
+          <div class="insta-hover"><i class="ri-instagram-line"></i></div>
+        </div>
+        <div class="insta-item">
+          <img src="https://images.unsplash.com/photo-1485968579580-b6d095142e6e?w=600&q=80" alt="Balikaa Instagram 2" />
+          <div class="insta-hover"><i class="ri-instagram-line"></i></div>
+        </div>
+        <div class="insta-item">
+          <img src="https://images.unsplash.com/photo-1502716119720-b23a93e5fe1b?w=600&q=80" alt="Balikaa Instagram 3" />
+          <div class="insta-hover"><i class="ri-instagram-line"></i></div>
+        </div>
+        <div class="insta-item">
+          <img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?w=600&q=80" alt="Balikaa Instagram 4" />
+          <div class="insta-hover"><i class="ri-instagram-line"></i></div>
+        </div>
+        <div class="insta-item">
+          <img src="https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=600&q=80" alt="Balikaa Instagram 5" />
+          <div class="insta-hover"><i class="ri-instagram-line"></i></div>
+        </div>
+        <div class="insta-item">
+          <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?w=600&q=80" alt="Balikaa Instagram 6" />
+          <div class="insta-hover"><i class="ri-instagram-line"></i></div>
+        </div>
+      </div>
+
+      <div class="insta-cta reveal">
+        <a href="https://www.instagram.com/balikaaofficial" target="_blank" class="btn btn-outline">
+          <i class="ri-instagram-line"></i> Follow @balikaaofficial
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CONTACT / NEWSLETTER
+  ============================================================ -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="contact-inner reveal">
+        <p class="section-tag">Stay in the loop</p>
+        <h2 class="section-title">Get Early Access</h2>
+        <p class="section-sub">
+          Drop alerts, exclusive deals, and behind-the-scenes — straight to your inbox.
+        </p>
+        <form class="newsletter-form" id="newsletterForm">
+          <input
+            type="email"
+            placeholder="your@email.com"
+            class="newsletter-input"
+            id="emailInput"
+            required
+          />
+          <button type="submit" class="btn btn-dark">Subscribe</button>
+        </form>
+        <p class="form-msg" id="formMsg"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FOOTER
+  ============================================================ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+
+        <!-- Brand col -->
+        <div class="footer-col brand-col">
+          <a href="#home" class="footer-logo">BALIKAA</a>
+          <p class="footer-tagline">Feminine streetwear.<br/>Made to stand out.</p>
+          <div class="social-links">
+            <a href="#" aria-label="Instagram"><i class="ri-instagram-line"></i></a>
+            <a href="#" aria-label="Pinterest"><i class="ri-pinterest-line"></i></a>
+            <a href="#" aria-label="Twitter / X"><i class="ri-twitter-x-line"></i></a>
+            <a href="#" aria-label="YouTube"><i class="ri-youtube-line"></i></a>
+          </div>
+        </div>
+
+        <!-- Quick links -->
+        <div class="footer-col">
+          <h4 class="footer-heading">Shop</h4>
+          <ul class="footer-links">
+            <li><a href="#shop">All Products</a></li>
+            <li><a href="#oversized">Oversized Tees</a></li>
+            <li><a href="#cropfits">Crop Fits</a></li>
+            <li><a href="#arrivals">New Arrivals</a></li>
+          </ul>
+        </div>
+
+        <!-- Info links -->
+        <div class="footer-col">
+          <h4 class="footer-heading">Info</h4>
+          <ul class="footer-links">
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#contact">Contact</a></li>
+            <li><a href="#">Size Guide</a></li>
+            <li><a href="#">Returns & Exchanges</a></li>
+            <li><a href="#">Shipping Info</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact col -->
+        <div class="footer-col">
+          <h4 class="footer-heading">Contact</h4>
+          <ul class="footer-links contact-list">
+            <li><i class="ri-mail-line"></i> hello@balikaa.com</li>
+            <li><i class="ri-instagram-line"></i> @balikaaofficial</li>
+            <li><i class="ri-map-pin-line"></i> Jaipur, India</li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2025 BALIKAA. All rights reserved. Designed with ♥ for girls who stand out.</p>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================================================
+       CART SIDEBAR
+  ============================================================ -->
+  <div class="cart-sidebar" id="cartSidebar">
+    <div class="cart-header">
+      <h3>Your Bag</h3>
+      <button class="cart-close" id="cartClose"><i class="ri-close-line"></i></button>
+    </div>
+    <div class="cart-items" id="cartItems">
+      <!-- Cart items injected by JS -->
+      <p class="cart-empty">Your bag is empty.</p>
+    </div>
+    <div class="cart-footer" id="cartFooter">
+      <div class="cart-total">
+        <span>Total</span>
+        <span id="cartTotal">₹0</span>
+      </div>
+      <button class="btn btn-dark full-btn">Checkout</button>
+    </div>
+  </div>
+  <div class="cart-backdrop" id="cartBackdrop"></div>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
